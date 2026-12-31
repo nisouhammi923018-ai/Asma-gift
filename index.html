@@ -1,0 +1,129 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#fce4ef">
+<meta name="description" content="Lamsa — مواقع هدايا رقمية مخصصة، بلمسة منك.">
+<title>Lamsa | مواقع هدايا رقمية</title>
+<style>
+:root{--pink:#e8175b;--pink2:#ff5a91;--wine:#4a1239;--ink:#36152e;--muted:#78566c;--pale:#fff5f9;--line:#f5c7d9;--white:#fff;--shadow:0 14px 36px #8f31501c}
+*{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;font-family:Tahoma,Arial,sans-serif;color:var(--ink);background:linear-gradient(180deg,#fff7fa,#fff 62%,#fff5f9)}a{color:inherit;text-decoration:none}button,input,textarea,select{font:inherit}.wrap{width:min(1160px,92%);margin:auto}
+header{position:sticky;top:0;z-index:20;background:#fff9fcdf;backdrop-filter:blur(14px);border-bottom:1px solid #f7d9e5}
+.nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:20px}.brand{display:flex;align-items:center;gap:10px;color:var(--wine);font-size:34px;font-weight:800;font-style:italic;letter-spacing:-2px}.brand-mark{width:42px;height:42px;border:4px solid var(--pink);border-radius:50% 50% 50% 8px;transform:rotate(-35deg);display:grid;place-items:center;color:var(--pink);font-size:22px}.brand small{display:block;font-size:10px;letter-spacing:1px;color:var(--pink);font-style:normal;font-weight:600;margin-top:-5px}
+.links{display:flex;align-items:center;gap:26px;font-size:14px;font-weight:700}.links a:hover{color:var(--pink)}.nav-actions{display:flex;align-items:center;gap:10px}.lang{border:0;background:transparent;cursor:pointer;color:var(--wine);font-weight:700;padding:9px}.menu{display:none;border:0;background:#ffe5ef;border-radius:12px;padding:10px;color:var(--wine)}
+.hero{padding:46px 0 32px;overflow:hidden;background:radial-gradient(ellipse at 15% 25%,#ffd6e5 0,transparent 38%),radial-gradient(ellipse at 90% 20%,#ffe0eb 0,transparent 34%)}
+.hero-grid{display:grid;grid-template-columns: .95fr 1.05fr;align-items:center;gap:26px}.eyebrow{display:inline-flex;gap:8px;align-items:center;background:#ffe3ee;color:#b80e4c;padding:9px 15px;border-radius:99px;font-size:13px;font-weight:700}.hero h1{font-size:clamp(38px,5vw,62px);line-height:1.2;margin:18px 0 14px;color:var(--wine)}.hero h1 em{color:var(--pink);font-style:normal}.hero p{font-size:18px;line-height:1.9;color:#78566c;max-width:520px;margin:0 0 25px}.actions{display:flex;gap:12px;flex-wrap:wrap}.btn{border:0;display:inline-flex;justify-content:center;align-items:center;gap:9px;padding:14px 23px;border-radius:99px;font-weight:800;cursor:pointer;transition:.2s}.btn:hover{transform:translateY(-2px)}.primary{background:linear-gradient(135deg,#ff4c88,#ce064b);color:white;box-shadow:0 10px 22px #e8175b36}.outline{border:1.5px solid var(--wine);background:#fff8;color:var(--wine)}.hero-art{position:relative}.hero-art img{display:block;width:100%;border-radius:28px;box-shadow:var(--shadow);object-fit:cover;aspect-ratio:1.65}.floating{position:absolute;bottom:-15px;left:18px;background:white;border:1px solid #f8d6e3;padding:12px 17px;border-radius:16px;box-shadow:var(--shadow);font-weight:700;color:var(--wine)}.floating b{color:var(--pink)}
+section{padding:46px 0}.section-head{text-align:center;margin-bottom:25px}.section-head .kicker{color:var(--pink);font-size:13px;font-weight:800}.section-head h2{font-size:32px;color:var(--wine);margin:8px 0}.section-head p{color:var(--muted);margin:0}.cards{display:grid;grid-template-columns:repeat(5,1fr);gap:16px}.gift-card{overflow:hidden;background:#fff;border:1px solid #f5d5e1;border-radius:20px;box-shadow:var(--shadow);transition:.22s;cursor:pointer}.gift-card:hover{transform:translateY(-5px);box-shadow:0 18px 35px #8f31502b}.gift-card img{width:100%;height:145px;object-fit:cover;display:block}.gift-card .info{padding:14px}.gift-card h3{margin:0 0 5px;font-size:16px;color:var(--wine)}.gift-card p{margin:0;color:var(--muted);font-size:13px}.choose{display:flex;align-items:center;justify-content:space-between;margin-top:12px;color:var(--pink);font-weight:800;font-size:13px}
+.benefits{background:linear-gradient(110deg,#fff0f6,#ffe3ee);border-block:1px solid #f8d0df}.benefit-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.benefit{display:flex;align-items:center;gap:13px;padding:13px}.benefit .ico{width:48px;height:48px;border-radius:16px;background:white;color:var(--pink);display:grid;place-items:center;font-size:24px}.benefit b{display:block;margin-bottom:4px}.benefit small{color:var(--muted)}
+.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}.step{background:white;border:1px solid var(--line);border-radius:20px;padding:23px;box-shadow:var(--shadow)}.step span{display:grid;place-items:center;width:38px;height:38px;background:#ffe4ee;color:var(--pink);border-radius:50%;font-weight:900}.step h3{margin:14px 0 7px;color:var(--wine)}.step p{margin:0;color:var(--muted);line-height:1.7;font-size:14px}
+.cta{background:linear-gradient(120deg,#4a1239,#9d174f);color:white;border-radius:28px;padding:34px;display:flex;justify-content:space-between;align-items:center;gap:20px}.cta h2{font-size:29px;margin:0 0 8px}.cta p{margin:0;color:#f9dce9}.cta .btn{background:white;color:var(--wine)}
+footer{margin-top:45px;padding:28px 0;background:#fff0f6;border-top:1px solid var(--line)}.foot{display:flex;justify-content:space-between;align-items:center;gap:18px;color:var(--muted);font-size:13px}.foot strong{font-size:22px;color:var(--wine)}
+.modal-backdrop{position:fixed;inset:0;background:#240d1dcc;display:none;align-items:center;justify-content:center;padding:16px;z-index:50}.modal-backdrop.show{display:flex}.modal{background:white;width:min(560px,100%);max-height:92vh;overflow:auto;border-radius:24px;padding:24px;box-shadow:0 25px 80px #1a071b55}.modal-head{display:flex;justify-content:space-between;align-items:center;gap:10px}.modal h2{margin:0;color:var(--wine)}.close{border:0;background:#ffe8f0;border-radius:50%;width:38px;height:38px;cursor:pointer;color:var(--wine);font-size:20px}.field{margin-top:14px}.field label{display:block;font-size:13px;font-weight:800;margin-bottom:7px}.field input,.field textarea,.field select{width:100%;border:1px solid #e9c8d6;border-radius:12px;padding:12px;background:#fffafd;outline:none}.field input:focus,.field textarea:focus,.field select:focus{border-color:var(--pink);box-shadow:0 0 0 3px #e8175b16}.field textarea{min-height:86px;resize:vertical}.form-note{color:var(--muted);font-size:12px;line-height:1.6;margin:13px 0}.modal .btn{width:100%;margin-top:10px}.toast{position:fixed;bottom:20px;left:50%;transform:translate(-50%,20px);opacity:0;background:#35112b;color:white;padding:12px 18px;border-radius:99px;z-index:60;transition:.25s}.toast.show{opacity:1;transform:translate(-50%,0)}
+[dir=ltr] .hero-grid{direction:ltr}[dir=ltr] .hero-copy{direction:ltr;text-align:left}[dir=ltr] .floating{left:auto;right:18px}
+@media(max-width:900px){.links{display:none;position:absolute;top:76px;right:4%;left:4%;background:white;padding:18px;border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);flex-direction:column;align-items:stretch}.links.open{display:flex}.menu{display:block}.hero-grid{grid-template-columns:1fr}.hero-copy{text-align:center}.hero p{margin-inline:auto}.actions{justify-content:center}.cards{grid-template-columns:repeat(3,1fr)}.benefit-grid{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:600px){.nav{height:66px}.brand{font-size:27px}.brand-mark{width:34px;height:34px}.hero{padding-top:28px}.hero h1{font-size:39px}.hero p{font-size:15px}.hero-art img{aspect-ratio:1.35}.cards{grid-template-columns:repeat(2,1fr);gap:11px}.gift-card img{height:115px}.gift-card .info{padding:11px}.gift-card h3{font-size:14px}.benefit-grid{grid-template-columns:1fr 1fr;gap:4px}.benefit{padding:8px;gap:8px}.benefit .ico{width:39px;height:39px;font-size:19px}.benefit b{font-size:12px}.benefit small{font-size:10px}.steps{grid-template-columns:1fr}.cta{padding:25px;display:block;text-align:center}.cta .btn{margin-top:17px}.foot{flex-direction:column;text-align:center}}
+</style>
+</head>
+<body>
+<header>
+ <div class="wrap nav">
+  <a class="brand" href="#"><span class="brand-mark">♡</span><span>Lamsa<small>Digital Gifts · With a Touch</small></span></a>
+  <nav class="links" id="navLinks"><a href="#home" data-ar="الرئيسية" data-fr="Accueil">الرئيسية</a><a href="#gifts" data-ar="مواقع الهدايا" data-fr="Nos cadeaux">مواقع الهدايا</a><a href="#how" data-ar="كيف نعمل؟" data-fr="Comment ça marche">كيف نعمل؟</a><a href="#contact" data-ar="اتصل بنا" data-fr="Contact">اتصل بنا</a></nav>
+  <div class="nav-actions"><button class="lang" id="langBtn" type="button">🇫🇷 Français</button><button class="menu" id="menuBtn" aria-label="Menu">☰</button></div>
+ </div>
+</header>
+<main>
+<section class="hero" id="home"><div class="wrap hero-grid">
+ <div class="hero-copy"><span class="eyebrow" data-ar="✦ هدية مختلفة تبقى في الذاكرة" data-fr="✦ Un cadeau unique, inoubliable">✦ هدية مختلفة تبقى في الذاكرة</span>
+ <h1><span data-ar="Lamsa." data-fr="Lamsa.">Lamsa.</span><br><em data-ar="هديتك الرقمية… بلمسة منك" data-fr="Votre cadeau digital, votre touche.">هديتك الرقمية… بلمسة منك</em></h1>
+ <p data-ar="نصنع لك موقع هدية رقميًا خاصًا، يجمع صورك ورسالتك وذكرياتك في تجربة جميلة يمكنك مشاركتها مع من تحب." data-fr="Nous créons un mini-site cadeau personnalisé avec vos photos, votre message et vos souvenirs, à partager avec ceux que vous aimez.">نصنع لك موقع هدية رقميًا خاصًا، يجمع صورك ورسالتك وذكرياتك في تجربة جميلة يمكنك مشاركتها مع من تحب.</p>
+ <div class="actions"><a class="btn primary" href="#gifts" data-ar="🎁 اكتشف هدايانا" data-fr="🎁 Découvrir nos cadeaux">🎁 اكتشف هدايانا</a><a class="btn outline" href="#how" data-ar="كيف تعمل الخدمة؟　↗" data-fr="Comment ça marche ?　↗">كيف تعمل الخدمة؟　↗</a></div>
+ </div>
+ <div class="hero-art"><img src="assets/hero-gifts.jpg" alt="معاينة مواقع الهدايا الرقمية"><div class="floating">♡ <b data-ar="مصممة بحب" data-fr="Créé avec amour">مصممة بحب</b> · Lamsa</div></div>
+</div></section>
+<section id="gifts"><div class="wrap"><div class="section-head"><span class="kicker" data-ar="اختر المناسبة" data-fr="Choisissez l’occasion">اختر المناسبة</span><h2 data-ar="أفكار هدايا تلامس القلب" data-fr="Des cadeaux qui touchent le cœur">أفكار هدايا تلامس القلب</h2><p data-ar="اختر نوع موقع الهدية، وسنخصصه حسب قصتك." data-fr="Choisissez votre type de cadeau, nous le personnalisons selon votre histoire.">اختر نوع موقع الهدية، وسنخصصه حسب قصتك.</p></div>
+<div class="cards">
+ <article class="gift-card" data-kind-ar="موقع رومانسي" data-kind-fr="Site romantique" data-kind="romantic"><img src="assets/romantic.jpg" alt="موقع رومانسي"><div class="info"><h3 data-ar="مواقع رومانسية" data-fr="Sites romantiques">مواقع رومانسية</h3><p data-ar="عبّر عن حبك بطريقة مميزة" data-fr="Déclarez votre amour">عبّر عن حبك بطريقة مميزة</p><div class="choose"><span data-ar="اطلب الآن" data-fr="Commander">اطلب الآن</span> <b>←</b></div></div></article>
+ <article class="gift-card" data-kind-ar="موقع عيد ميلاد" data-kind-fr="Site anniversaire" data-kind="birthday"><img src="assets/birthday.jpg" alt="عيد ميلاد"><div class="info"><h3 data-ar="عيد الميلاد" data-fr="Anniversaire">عيد الميلاد</h3><p data-ar="اجعل يومه أكثر فرحًا" data-fr="Une journée encore plus spéciale">اجعل يومه أكثر فرحًا</p><div class="choose"><span data-ar="اطلب الآن" data-fr="Commander">اطلب الآن</span> <b>←</b></div></div></article>
+ <article class="gift-card" data-kind-ar="موقع ذكريات" data-kind-fr="Site souvenirs" data-kind="memories"><img src="assets/memories.jpg" alt="ذكريات"><div class="info"><h3 data-ar="مواقع الذكريات" data-fr="Sites souvenirs">مواقع الذكريات</h3><p data-ar="اجمع أجمل لحظاتكم" data-fr="Revivez vos moments">اجمع أجمل لحظاتكم</p><div class="choose"><span data-ar="اطلب الآن" data-fr="Commander">اطلب الآن</span> <b>←</b></div></div></article>
+ <article class="gift-card" data-kind-ar="موقع مناسبة خاصة" data-kind-fr="Site fête" data-kind="celebration"><img src="assets/christmas.jpg" alt="مناسبة خاصة"><div class="info"><h3 data-ar="مناسبات خاصة" data-fr="Fêtes & occasions">مناسبات خاصة</h3><p data-ar="شارك فرحة كل مناسبة" data-fr="Partagez la magie">شارك فرحة كل مناسبة</p><div class="choose"><span data-ar="اطلب الآن" data-fr="Commander">اطلب الآن</span> <b>←</b></div></div></article>
+ <article class="gift-card" data-kind-ar="موقع حسب الطلب" data-kind-fr="Site sur mesure" data-kind="custom"><img src="assets/custom.jpg" alt="تصميم خاص"><div class="info"><h3 data-ar="تصميم حسب الطلب" data-fr="Sur mesure">تصميم حسب الطلب</h3><p data-ar="فكرتك، ونحن ننفذها" data-fr="Votre idée, notre création">فكرتك، ونحن ننفذها</p><div class="choose"><span data-ar="اطلب الآن" data-fr="Commander">اطلب الآن</span> <b>←</b></div></div></article>
+</div></div></section>
+<section class="benefits"><div class="wrap benefit-grid">
+ <div class="benefit"><span class="ico">♡</span><div><b data-ar="تصميم مخصص" data-fr="Design personnalisé">تصميم مخصص</b><small data-ar="على ذوقك ومناسبتك" data-fr="Selon votre style">على ذوقك ومناسبتك</small></div></div>
+ <div class="benefit"><span class="ico">⚡</span><div><b data-ar="تسليم سريع" data-fr="Livraison rapide">تسليم سريع</b><small data-ar="برابط خاص لموقعك" data-fr="Avec un lien unique">برابط خاص لموقعك</small></div></div>
+ <div class="benefit"><span class="ico">☏</span><div><b data-ar="مرافقة عبر واتساب" data-fr="Assistance WhatsApp">مرافقة عبر واتساب</b><small data-ar="نتابع طلبك خطوة بخطوة" data-fr="Suivi de votre commande">نتابع طلبك خطوة بخطوة</small></div></div>
+ <div class="benefit"><span class="ico">◇</span><div><b data-ar="دفع محلي" data-fr="Paiement local">دفع محلي</b><small data-ar="BaridiMob و CCP" data-fr="BaridiMob et CCP">BaridiMob و CCP</small></div></div>
+</div></section>
+<section id="how"><div class="wrap"><div class="section-head"><span class="kicker" data-ar="بكل سهولة" data-fr="Tout simplement">بكل سهولة</span><h2 data-ar="كيف تحصل على موقع هديتك؟" data-fr="Comment commander votre cadeau ?">كيف تحصل على موقع هديتك؟</h2></div><div class="steps">
+ <div class="step"><span>1</span><h3 data-ar="اختر التصميم" data-fr="Choisissez le modèle">اختر التصميم</h3><p data-ar="حدد المناسبة ونوع موقع الهدية الذي يناسبك." data-fr="Sélectionnez l’occasion et le style qui vous plaît.">حدد المناسبة ونوع موقع الهدية الذي يناسبك.</p></div>
+ <div class="step"><span>2</span><h3 data-ar="أرسل التفاصيل" data-fr="Envoyez les détails">أرسل التفاصيل</h3><p data-ar="شارك معنا الاسم والرسالة والصور التي تريد إضافتها." data-fr="Partagez le prénom, votre message et les photos à intégrer.">شارك معنا الاسم والرسالة والصور التي تريد إضافتها.</p></div>
+ <div class="step"><span>3</span><h3 data-ar="استلم رابطك" data-fr="Recevez votre lien">استلم رابطك</h3><p data-ar="بعد تأكيد السعر والدفع، نجهز موقعك ونرسل لك رابطه." data-fr="Après confirmation du tarif et du paiement, nous préparons votre site et envoyons le lien.">بعد تأكيد السعر والدفع، نجهز موقعك ونرسل لك رابطه.</p></div>
+</div></div></section>
+<section id="contact"><div class="wrap"><div class="cta"><div><h2 data-ar="جاهز تصنع مفاجأة لا تُنسى؟" data-fr="Prêt à créer une surprise inoubliable ?">جاهز تصنع مفاجأة لا تُنسى؟</h2><p data-ar="احكِ لنا فكرتك، ودع الباقي علينا." data-fr="Racontez-nous votre idée, nous nous occupons du reste.">احكِ لنا فكرتك، ودع الباقي علينا.</p></div><a class="btn" href="https://wa.me/213660638690" target="_blank" rel="noopener" data-ar="تواصل معنا عبر واتساب　↗" data-fr="Contactez-nous sur WhatsApp　↗">تواصل معنا عبر واتساب　↗</a></div></div></section>
+</main>
+<footer><div class="wrap foot"><strong>Lamsa ♡</strong><span data-ar="هديتك الرقمية… بلمسة منك." data-fr="Votre cadeau digital, votre touche.">هديتك الرقمية… بلمسة منك.</span><span>© 2026 Lamsa · DZD</span></div></footer>
+<div class="modal-backdrop" id="orderModal"><div class="modal" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+ <div class="modal-head"><h2 id="modalTitle" data-ar="اطلب موقع هديتك" data-fr="Commander votre site cadeau">اطلب موقع هديتك</h2><button class="close" id="closeModal" aria-label="Close">×</button></div>
+ <form id="orderForm">
+  <div class="field"><label for="customer" data-ar="اسمك" data-fr="Votre nom">اسمك</label><input id="customer" required autocomplete="name" placeholder="الاسم الكامل"></div>
+  <div class="field"><label for="mobile" data-ar="رقم هاتفك" data-fr="Votre téléphone">رقم هاتفك</label><input id="mobile" required type="tel" autocomplete="tel" placeholder="06XXXXXXXX"></div>
+  <div class="field"><label for="kind" data-ar="نوع موقع الهدية" data-fr="Type de site cadeau">نوع موقع الهدية</label><select id="kind"></select></div>
+  <div class="field"><label for="recipient" data-ar="لمن الهدية؟ (اختياري)" data-fr="Pour qui ? (facultatif)">لمن الهدية؟ (اختياري)</label><input id="recipient" placeholder="الاسم أو صلة القرابة"></div>
+  <div class="field"><label for="details" data-ar="تفاصيل إضافية" data-fr="Détails supplémentaires">تفاصيل إضافية</label><textarea id="details" placeholder="اكتب فكرتك أو الرسالة التي تريد إضافتها..."></textarea></div>
+  <div class="field"><label for="payment" data-ar="طريقة الدفع المفضلة" data-fr="Mode de paiement souhaité">طريقة الدفع المفضلة</label><select id="payment"><option value="BaridiMob">BaridiMob</option><option value="CCP">CCP</option></select></div>
+  <p class="form-note" data-ar="بالضغط على الإرسال ستفتح محادثة واتساب مع Lamsa وتجد تفاصيل طلبك جاهزة. سنؤكد السعر وبيانات الدفع معك قبل أي تحويل." data-fr="En envoyant, WhatsApp s’ouvrira avec le récapitulatif de votre demande. Nous confirmerons le prix et les informations de paiement avant tout transfert.">بالضغط على الإرسال ستفتح محادثة واتساب مع Lamsa وتجد تفاصيل طلبك جاهزة. سنؤكد السعر وبيانات الدفع معك قبل أي تحويل.</p>
+  <button class="btn primary" type="submit" data-ar="إرسال الطلب عبر واتساب ↗" data-fr="Envoyer sur WhatsApp ↗">إرسال الطلب عبر واتساب ↗</button>
+ </form>
+</div></div><div class="toast" id="toast"></div>
+<script>
+const WA='213660638690';
+let language='ar';
+const categories=[
+ ['romantic','موقع رومانسي','Site romantique'],['birthday','موقع عيد ميلاد','Site anniversaire'],['memories','موقع ذكريات','Site souvenirs'],['celebration','موقع مناسبة خاصة','Site fête'],['custom','تصميم حسب الطلب','Sur mesure']
+];
+const $=id=>document.getElementById(id);
+function setLanguage(lang){
+ language=lang;document.documentElement.lang=lang;document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ document.querySelectorAll('[data-ar]').forEach(el=>el.textContent=el.dataset[lang]);
+ $('langBtn').textContent=lang==='ar'?'🇫🇷 Français':'🇩🇿 العربية';
+ $('kind').innerHTML=categories.map(c=>`<option value="${c[0]}">${c[lang==='ar'?1:2]}</option>`).join('');
+}
+function openOrder(kind='custom'){
+ setLanguage(language);$('kind').value=kind;$('orderModal').classList.add('show');$('customer').focus();
+}
+function closeOrder(){$('orderModal').classList.remove('show')}
+document.querySelectorAll('.gift-card').forEach(card=>card.addEventListener('click',()=>openOrder(card.dataset.kind)));
+$('langBtn').addEventListener('click',()=>setLanguage(language==='ar'?'fr':'ar'));
+$('menuBtn').addEventListener('click',()=>$('navLinks').classList.toggle('open'));
+document.querySelectorAll('#navLinks a').forEach(a=>a.addEventListener('click',()=>$('navLinks').classList.remove('open')));
+$('closeModal').addEventListener('click',closeOrder);
+$('orderModal').addEventListener('click',e=>{if(e.target===$('orderModal'))closeOrder()});
+$('orderForm').addEventListener('submit',e=>{
+ e.preventDefault();
+ const name=$('customer').value.trim(), phone=$('mobile').value.trim();
+ if(!name||!phone)return;
+ const selected=categories.find(c=>c[0]===$('kind').value);
+ const kind=selected?selected[language==='ar'?1:2]:'Custom';
+ const lines=language==='ar'?[
+ 'مرحباً Lamsa، أريد طلب موقع هدية.',
+ 'الاسم: '+name,'الهاتف: '+phone,'نوع الموقع: '+kind,
+ 'الهدية إلى: '+($('recipient').value.trim()||'غير محدد'),
+ 'التفاصيل: '+($('details').value.trim()||'لا توجد'),
+ 'طريقة الدفع المفضلة: '+$('payment').value,
+ 'يرجى تأكيد السعر ومدة التسليم وبيانات الدفع.'
+ ]:[
+ 'Bonjour Lamsa, je souhaite commander un site cadeau.',
+ 'Nom : '+name,'Téléphone : '+phone,'Type : '+kind,
+ 'Pour : '+($('recipient').value.trim()||'Non précisé'),
+ 'Détails : '+($('details').value.trim()||'Aucun'),
+ 'Paiement souhaité : '+$('payment').value,
+ 'Merci de confirmer le tarif, le délai et les informations de paiement.'
+ ];
+ window.open('https://wa.me/'+WA+'?text='+encodeURIComponent(lines.join('\n')),'_blank','noopener,noreferrer');
+ closeOrder();
+});
+setLanguage('ar');
+</script>
+</body></html>
